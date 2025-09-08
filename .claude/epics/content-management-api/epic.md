@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-07T17:40:03Z
 progress: 0%
 prd: .claude/prds/content-management-api.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/leebo/fast_go/issues/2
 ---
 
 # Epic: content-management-api
@@ -156,14 +156,14 @@ High-level task categories that will be created:
 4. Security hardening and testing (Week 5-6)
 
 ## Tasks Created
-- [ ] 001.md - Database Setup (parallel: false)
-- [ ] 002.md - Authentication System (parallel: false)
-- [ ] 003.md - User Management API (parallel: false)
-- [ ] 004.md - Article Management API (parallel: true)
-- [ ] 005.md - File Upload System (parallel: true)
-- [ ] 006.md - Public API (parallel: true)
-- [ ] 007.md - Redis Caching (parallel: false)
-- [ ] 008.md - Security & Validation (parallel: true)
+- [ ] #3 - Database Setup (parallel: false)
+- [ ] #4 - Authentication System (parallel: false)
+- [ ] #7 - User Management API (parallel: false)
+- [ ] #8 - Article Management API (parallel: true)
+- [ ] #9 - File Upload System (parallel: true)
+- [ ] #10 - Public API (parallel: true)
+- [ ] #11 - Redis Caching (parallel: false)
+- [ ] #12 - Security & Validation (parallel: true)
 
 Total tasks: 8
 Parallel tasks: 4
